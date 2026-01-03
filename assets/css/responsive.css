@@ -1,0 +1,946 @@
+/* Big screen :1200px. */
+@media (min-width: 1550px) and (max-width: 1750px) {
+	.explore__content h1 {
+		font-size: 36px;
+	}
+
+	.explore__content a {
+		font-size: 20px;
+	}
+}
+/* Big screen :1200px. */
+@media (min-width: 1200px) and (max-width: 1500px) {
+	.ticket-left-bg {
+		max-width: 100%;
+	}
+
+	.ticket-right-bg {
+		width: 50%;
+		height: 100%;
+		height: 1000px;
+	}
+	.explore__content h1 {
+		font-size: 36px;
+	}
+
+	.explore__content a {
+		font-size: 20px;
+	}
+	.explore__content p {
+		font-size: 20px;
+	}
+	.Attractions {
+		clip-path: polygon(0 7%, 100% 0%, 100% 90%, 0% 100%);
+	}
+
+	.explore {
+		margin: -100px 0 -110px;
+	}
+
+	.explore-row-2 .explore__image {
+		max-height: unset;
+		height: 560px;
+	}
+	.Pieces__image {
+		height: 1000px;
+	}
+
+	.Pieces {
+		height: 1020px;
+	}
+	.news__image {
+		height: 1000px;
+	}
+
+	.news__image img {
+		height: 100%;
+		object-fit: cover;
+	}
+	.news__block picture {
+		width: 165px;
+		height: 152px;
+	}
+
+	.news__block > div {
+		padding: 10px;
+	}
+
+	.news__block h4 {
+		font-size: 20px;
+		margin-bottom: 10px;
+	}
+
+	.news__block p {
+		font-size: 14px;
+	}
+
+	.news__block a span {
+		font-size: 14px;
+	}
+
+	h1 {
+		font-size: 52px;
+	}
+	.newsLatter__form {
+		max-width: 525px;
+	}
+	.footer__text p {
+		max-width: 900px;
+		margin-inline: auto;
+	}
+}
+
+/* Normal screen :992px. */
+@media (min-width: 992px) and (max-width: 1200px) {
+	:root {
+		--f18: 16px;
+		--f20: 16px;
+		--f22: 20px;
+		--f24: 20px;
+		--f28: 24px;
+		--f30: 26px;
+		--f32: 28px;
+		--f36: 30px;
+		--f40: 36px;
+		--f48: 40px;
+	}
+	body {
+		font-size: 16px;
+	}
+	.ticket-left-bg {
+		max-width: 100%;
+	}
+
+	.ticket-right-bg {
+		width: 50%;
+		height: 100%;
+		height: 1000px;
+	}
+	.explore__content h1 {
+		font-size: 36px;
+	}
+
+	.explore__content a {
+		font-size: 20px;
+	}
+	.explore__content p {
+		font-size: 20px;
+	}
+	.Attractions {
+		clip-path: polygon(0 7%, 100% 0%, 100% 90%, 0% 100%);
+	}
+
+	.explore {
+		margin: -100px 0 -110px;
+	}
+
+	.explore-row-2 .explore__image {
+		max-height: unset;
+		height: 560px;
+	}
+	.Pieces__image {
+		height: 800px;
+	}
+
+	.Pieces {
+		height: 840px;
+	}
+	.news__image {
+		height: 1000px;
+	}
+
+	.news__image img {
+		height: 100%;
+		object-fit: cover;
+	}
+	.news__block picture {
+		width: 180px;
+		height: 165px;
+	}
+
+	.news__block > div {
+		padding: 10px;
+	}
+
+	.news__block h4 {
+		font-size: 20px;
+		margin-bottom: 10px;
+	}
+
+	.news__block p {
+		font-size: 14px;
+	}
+
+	.news__block a span {
+		font-size: 14px;
+	}
+
+	h1 {
+		font-size: 52px;
+	}
+	.newsLatter__form {
+		max-width: 525px;
+	}
+	.footer__text p {
+		max-width: 900px;
+		margin-inline: auto;
+	}
+	.header__info p {
+		font-size: 16px;
+	}
+
+	.menu-area nav ul li a {
+		font-size: 16px;
+	}
+
+	.Attractions__block-image {
+		width: 330px;
+	}
+
+	.pricing__block-content h4 {
+		font-size: 20px;
+	}
+
+	.pricing__block-content p {
+		font-size: 14px;
+	}
+
+	.price-text h2 {
+		font-size: 30px;
+	}
+
+	.pricing__block {
+		height: 480px;
+	}
+
+	.pricing__block-btn a {
+		padding: 16px;
+	}
+	.hero__content h1 {
+		font-size: 70px;
+		left: -100px;
+	}
+
+	.hero__content h3 {
+		font-size: 24px;
+	}
+
+	.hero__content p {
+		font-size: 16px;
+	}
+	.event__block h3 {
+		font-size: 20px;
+	}
+	.event {
+		padding: 140px 0 80px;
+	}
+	.news {
+		padding: 100px 40px;
+	}
+
+	.news__block {
+		max-width: 900px;
+		align-items: center;
+		gap: 20px;
+	}
+}
+
+/* Tablet screen :768px. */
+@media (min-width: 768px) and (max-width: 991px) {
+	:root {
+		--f18: 16px;
+		--f20: 16px;
+		--f22: 20px;
+		--f24: 20px;
+		--f28: 24px;
+		--f30: 26px;
+		--f32: 28px;
+		--f36: 30px;
+		--f40: 36px;
+		--f48: 40px;
+	}
+	body {
+		font-size: 16px;
+	}
+	.logo-area {
+		text-align: left;
+	}
+	.header .row {
+		align-items: center;
+	}
+	.ticket-left-bg {
+		max-width: 100%;
+	}
+
+	.ticket-right-bg {
+		width: 50%;
+		height: 100%;
+		height: 1000px;
+	}
+	.explore__content h1 {
+		font-size: 36px;
+	}
+
+	.explore__content a {
+		font-size: 20px;
+	}
+	.explore__content p {
+		font-size: 20px;
+	}
+	.Attractions {
+		clip-path: polygon(0 4%, 100% 0%, 100% 90%, 0% 100%);
+		padding-top: 120px;
+	}
+
+	.pricing {
+		clip-path: polygon(0 2%, 100% 0%, 100% 97%, 0% 100%);
+		padding: 130px 0 130px;
+	}
+
+	.pricing .section__title {
+		margin-bottom: 50px;
+	}
+
+	.explore {
+		margin: -100px 0 -110px;
+	}
+
+	.explore-row-2 .explore__image {
+		max-height: unset;
+		height: 560px;
+	}
+	.Pieces__image {
+		height: 800px;
+		display: none;
+	}
+
+	.Pieces {
+		height: auto;
+		padding: 130px 0;
+	}
+	.news__image {
+		height: 1000px;
+	}
+
+	.news__image img {
+		height: 100%;
+		object-fit: cover;
+	}
+	.news__block picture {
+		width: 180px;
+		height: 165px;
+	}
+
+	.news__block > div {
+		padding: 10px;
+	}
+
+	.news__block h4 {
+		font-size: 20px;
+		margin-bottom: 10px;
+	}
+
+	.news__block p {
+		font-size: 14px;
+	}
+
+	.news__block a span {
+		font-size: 14px;
+	}
+
+	h1 {
+		font-size: 42px;
+	}
+	.newsLatter__form {
+		max-width: 525px;
+		margin: auto;
+		margin-top: 30px;
+	}
+	.footer__text p {
+		max-width: 900px;
+		margin-inline: auto;
+	}
+	.header__info p {
+		font-size: 16px;
+	}
+
+	.menu-area nav ul li a {
+		font-size: 16px;
+	}
+
+	.Attractions__block-image {
+		width: 250px;
+	}
+
+	.Attractions__block-info {
+		width: 112px;
+	}
+
+	.Attractions__block-info ul li h3 {
+		font-size: 20px;
+	}
+
+	.pricing__block-content h4 {
+		font-size: 26px;
+	}
+
+	.price-text h2 {
+		font-size: 30px;
+	}
+
+	.pricing__block {
+		height: 480px;
+		margin-bottom: 50px;
+	}
+
+	.pricing__block-btn a {
+		padding: 16px;
+	}
+	.hero__content h1 {
+		font-size: 70px;
+		left: auto;
+	}
+
+	.hero__content h3 {
+		font-size: 24px;
+	}
+
+	.hero__content p {
+		font-size: 16px;
+	}
+	.event__block h3 {
+		font-size: 20px;
+	}
+	.event {
+		padding: 140px 0 80px;
+		clip-path: polygon(0 6%, 100% 0%, 100% 94%, 0% 100%);
+	}
+	.news {
+		padding: 100px 40px;
+		margin-bottom: -80px;
+		margin-top: -50px;
+	}
+
+	.news__block {
+		max-width: 900px;
+		align-items: center;
+		gap: 20px;
+	}
+	.Attractions__block-content {
+		padding: 0 24px;
+	}
+
+	.hero__image,
+	.hero__image + a {
+		max-width: 400px;
+		margin-inline: auto;
+	}
+
+	.hero__content {
+		text-align: center;
+	}
+
+	.hero__content a {
+		justify-content: center;
+	}
+
+	.ticket-img {
+		display: none;
+	}
+
+	.ticket {
+		padding: 70px 0px 100px;
+	}
+
+	section.ticket .section-title {
+		text-align: center;
+	}
+
+	.ticket__form {
+		max-width: 520px;
+		margin: auto;
+	}
+
+	.event__content {
+		margin: auto;
+		text-align: center;
+		margin-bottom: 50px;
+	}
+	.explore__content {
+		padding: 70px 0px;
+	}
+
+	.explore__content.v2 {
+		margin: auto;
+		padding-bottom: 160px;
+	}
+	.Pieces__content {
+		margin: auto;
+		text-align: center;
+		max-width: 640px;
+	}
+
+	.Pieces__content a {
+		margin: auto;
+	}
+	.feedback__block-user {
+		gap: 20px;
+	}
+
+	.qt {
+		max-width: 36px;
+	}
+	.feedback {
+		padding: 130px 0 110px;
+		clip-path: polygon(0 8%, 100% 0%, 100% 94%, 0% 100%);
+	}
+	.footer {
+		clip-path: polygon(0 6%, 100% 0%, 100% 100%, 0% 100%);
+	}
+	.newsLatter-content {
+		flex-direction: column;
+		text-align: center;
+	}
+
+	.newsLatter-content p {
+		margin: auto;
+	}
+	.hero {
+		clip-path: polygon(0 0%, 100% 0%, 100% 95%, 0% 100%);
+		padding-bottom: 100px;
+	}
+
+	.feedback .section__title {
+		margin-bottom: 56px;
+	}
+
+	.feedback-wrapper {
+		gap: 50px;
+	}
+}
+
+/* small screen :320px. */
+@media (max-width: 767px) {
+	:root {
+		--f18: 16px;
+		--f20: 16px;
+		--f22: 20px;
+		--f24: 20px;
+		--f28: 24px;
+		--f30: 26px;
+		--f32: 28px;
+		--f36: 30px;
+		--f40: 36px;
+		--f48: 40px;
+	}
+	body {
+		font-size: 16px;
+	}
+	.logo-area {
+		text-align: left;
+	}
+	.header .row {
+		align-items: center;
+	}
+	.ticket-left-bg {
+		max-width: 100%;
+	}
+
+	.ticket-right-bg {
+		width: 50%;
+		height: 100%;
+		height: 1000px;
+	}
+	.explore__content h1 {
+		font-size: 32px;
+	}
+
+	.explore__content a {
+		font-size: 16px;
+		max-width: max-content;
+		height: 56px;
+	}
+	.explore__content p {
+		font-size: 16px;
+	}
+	.Attractions {
+		clip-path: polygon(0 2%, 100% 0%, 100% 90%, 0% 100%);
+		padding-top: 100px;
+		padding-bottom: 80px;
+	}
+
+	.pricing {
+		clip-path: polygon(0 2%, 100% 0%, 100% 98%, 0% 100%);
+		padding: 100px 0 100px;
+	}
+
+	.pricing .section__title {
+		margin-bottom: 50px;
+	}
+
+	.explore {
+		margin: -60px 0 -133px;
+	}
+
+	.explore-row-2 .explore__image {
+		max-height: unset;
+		height: 420px;
+	}
+	.Pieces__image {
+		height: 800px;
+		display: none;
+	}
+
+	.Pieces {
+		height: auto;
+		padding: 130px 0;
+	}
+	.news__image {
+		height: 1000px;
+	}
+
+	.news__image img {
+		height: 100%;
+		object-fit: cover;
+	}
+	.news__block picture {
+		width: 180px;
+		height: 165px;
+	}
+
+	.news__block > div {
+		padding: 10px;
+	}
+
+	.news__block h4 {
+		font-size: 20px;
+		margin-bottom: 10px;
+	}
+
+	.news__block p {
+		font-size: 14px;
+		margin: 0;
+		margin-top: 10px;
+	}
+
+	.news__block a span {
+		font-size: 14px;
+	}
+
+	h1 {
+		font-size: 32px;
+	}
+	.newsLatter__form {
+		max-width: 525px;
+		margin: auto;
+		margin-top: 30px;
+		height: 60px;
+	}
+	.footer__text p {
+		max-width: 900px;
+		margin-inline: auto;
+		margin-top: 30px;
+		font-size: 15px;
+	}
+
+	.footer__bottom p {
+		font-size: 14px;
+	}
+	.header__info p {
+		font-size: 16px;
+	}
+
+	.menu-area nav ul li a {
+		font-size: 16px;
+	}
+
+	.Attractions__block-image {
+		width: auto;
+	}
+
+	.Attractions__block-info {
+		width: 100%;
+		height: 175px;
+		padding-top: 30px;
+	}
+
+	.Attractions__block-info ul li h3 {
+		font-size: 18px;
+	}
+
+	.pricing__block-content h4 {
+		font-size: 22px;
+	}
+
+	.price-text h2 {
+		font-size: 30px;
+	}
+
+	.pricing__block {
+		height: 480px;
+		margin-bottom: 50px;
+	}
+
+	.pricing__block-btn a {
+		padding: 16px;
+	}
+	.hero__content h1 {
+		font-size: 42px;
+		left: auto;
+	}
+
+	.hero__content h3 {
+		font-size: 20px;
+	}
+
+	.hero__content p {
+		font-size: 16px;
+	}
+	.event__block h3 {
+		font-size: 20px;
+	}
+	.event {
+		padding: 110px 0 70px;
+		clip-path: polygon(0 3%, 100% 0%, 100% 97%, 0% 100%);
+	}
+	.news {
+		padding: 100px 40px 0;
+		margin-bottom: 0;
+		margin-top: -50px;
+	}
+
+	.news__block {
+		max-width: 900px;
+		align-items: center;
+		gap: 12px;
+		flex-direction: column;
+		text-align: center;
+		margin-bottom: 40px;
+	}
+	.Attractions__block-content {
+		padding: 24px;
+	}
+
+	.hero__image,
+	.hero__image + a {
+		max-width: 400px;
+		margin-inline: auto;
+	}
+
+	.theme-btn {
+		font-size: 15px;
+		height: 56px;
+	}
+
+	.hero__content {
+		text-align: center;
+	}
+
+	.hero__content a {
+		justify-content: center;
+	}
+
+	.ticket-img {
+		display: none;
+	}
+
+	.ticket {
+		padding: 41px 0px 125px;
+	}
+
+	section.ticket .section-title {
+		text-align: center;
+	}
+
+	.ticket__form {
+		max-width: 520px;
+		margin: auto;
+		padding: 32px 20px;
+		gap: 20px;
+	}
+
+	.counter span {
+		width: 40px;
+		height: 40px;
+		font-size: 20px;
+	}
+
+	.ticket__form input {
+		height: 52px;
+		padding: 0 20px;
+		font-size: 14px;
+	}
+
+	.event__content {
+		margin: auto;
+		text-align: center;
+		margin-bottom: 50px;
+	}
+	.explore__content {
+		padding: 60px 0px;
+	}
+
+	.explore__content.v2 {
+		margin: auto;
+		padding: 20px;
+		padding-bottom: 160px;
+	}
+	.Pieces__content {
+		margin: auto;
+		text-align: center;
+		max-width: 640px;
+	}
+
+	.Pieces__content a {
+		margin: auto;
+	}
+	.feedback__block-user {
+		gap: 20px;
+	}
+
+	.qt {
+		max-width: 36px;
+	}
+	.feedback {
+		padding: 80px 0 80px;
+		clip-path: polygon(0 4%, 100% 0%, 100% 96%, 0% 100%);
+	}
+	.footer {
+		clip-path: polygon(0 3%, 100% 0%, 100% 100%, 0% 100%);
+		padding-top: 110px;
+	}
+	.newsLatter-content {
+		flex-direction: column;
+		text-align: center;
+	}
+
+	.newsLatter-content p {
+		margin: auto;
+		font-size: 15px;
+	}
+	.hero {
+		clip-path: polygon(0 0%, 100% 0%, 100% 97%, 0% 100%);
+		padding: 160px 0 100px;
+	}
+
+	.feedback .section__title {
+		margin-bottom: 56px;
+		text-align: center;
+	}
+
+	.feedback-wrapper {
+		gap: 40px;
+		flex-direction: column;
+	}
+
+	.feedback-wrapper .separet {
+		width: 100%;
+		height: 2px;
+		border: none;
+		border-top: 2px dashed #ffffff;
+	}
+	.Attractions__block {
+		flex-direction: column;
+		height: auto;
+		clip-path: polygon(0 5%, 100% 0%, 100% 95%, 0% 100%);
+		padding-bottom: 50px;
+		margin-inline-start: -12px;
+		margin-inline-end: -12px;
+	}
+
+	.Attractions__block.v2 {
+		flex-direction: column-reverse;
+	}
+
+	.Attractions__block-info ul {
+		display: flex;
+		width: 100%;
+		align-items: end;
+		margin: 0 !important;
+	}
+
+	.Attractions__block-info ul li {
+		width: 33%;
+		border-top: 0;
+		border-left: 1px dashed;
+	}
+
+	.Attractions__block-info ul li img {
+		max-width: 30px;
+	}
+	.price-text {
+		position: unset;
+		height: auto;
+		width: 100%;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		flex-direction: row;
+		gap: 30px;
+		padding: 13px;
+		margin: auto;
+		margin-top: 17px;
+	}
+
+	.pricing__block-content {
+		padding-right: 20px;
+	}
+	.news__content h1 {
+		text-align: center;
+	}
+	.Attractions__title {
+		text-align: center;
+	}
+
+	.newsLatter-content h2 {
+		font-size: 24px;
+	}
+
+	.footer__nav {
+		margin-bottom: 40px;
+	}
+
+	.footer__nav h4 {
+		font-size: 22px;
+	}
+
+	.footer__nav a {
+		font-size: 15px;
+	}
+
+	.footer__nav-info ul {
+		gap: 24px;
+	}
+	img.star-img {
+		display: none;
+	}
+}
+
+/* Large Mobile screen :480px. */
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+	.container {
+		width: 450px;
+	}
+}
+
+@media only screen and (max-width: 768px) {
+	.aos-animate {
+		-o-transition-property: none !important;
+		-moz-transition-property: none !important;
+		-ms-transition-property: none !important;
+		-webkit-transition-property: none !important;
+		transition-property: none !important;
+
+		-o-transform: none !important;
+		-moz-transform: none !important;
+		-ms-transform: none !important;
+		-webkit-transform: none !important;
+		transform: none !important;
+
+		-webkit-animation: none !important;
+		-moz-animation: none !important;
+		-o-animation: none !important;
+		-ms-animation: none !important;
+		animation: none !important;
+	}
+}
